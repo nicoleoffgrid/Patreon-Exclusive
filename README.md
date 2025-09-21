@@ -3,7 +3,7 @@ Hi, I’m Nicole—a passionate content creator, nature enthusiast, and advocate
 
 Through my videos, photos, and stories, I share the realities, challenges, and joys of living closer to nature—whether it’s growing my own food, DIY solar projects, or navigating the highs and lows of leaving the mainstream behind.
 
-Link: [https://www.patreon.com/cw/nicolleloveofficial]([url](https://www.patreon.com/cw/nicolleloveofficial))
+Link: [https://www.patreon.com/cw/nicolleloveofficial]([[url](https://www.patreon.com/cw/nicolleloveofficial)](https://www.patreon.com/cw/nicolleloveofficial))
 
 Why support me on Patreon?
 
